@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "行间 · 起点浮窗阅读",
+  "version": "0.1.0",
+  "description": "将你在起点网页中打开的章节发送到本机透明阅读浮窗。",
+  "minimum_chrome_version": "105",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "https://www.qidian.com/*",
+    "https://read.qidian.com/*",
+    "https://qidian.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "行间阅读",
+    "default_popup": "popup.html"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyc8TotHTALXjyoQD5y2x6TJknerb4toMBYfSr01lfXz9GuceE1xT1x3WdhCvaMwjSiLvk/keT2qtmFe5934M0C56bPDK/ZleJC/dNCEOHSc60gLlc3QShGexSGAx3L+deOQFJwlYvTRBFK+L7EZr7sDENiUswGpJwHSMk5C1+4QWZm6GyIPmNKsqtX9fe1r2YmVdi7oSGpUMJcLq555mjyDXD+MiZV4FsNrvlVh/tqvABFU17hM/ZNjIC3aBTkqYPf+hIl6qzcB6nPOFRl3t2trzYfas7xMiqluF8qUbvoGnZsdUZ499cuGvX9OT4UrtEVCgr1YrtUREQDRKSzSGRwIDAQAB"
+}
